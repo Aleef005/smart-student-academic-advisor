@@ -1,6 +1,10 @@
 # Smart Student Academic Advisor
 ### An Intelligent Knowledge-Based Expert System
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://smart-student-academic-advisor-nytg7zorggue2vxlznsizn.streamlit.app/)
+
+**Live Demo:** https://smart-student-academic-advisor-nytg7zorggue2vxlznsizn.streamlit.app/
+
 An interactive, modular Artificial Intelligence web application that advises students on **academic specializations**, **programming languages**, **subjects**, **career paths**, and **prerequisite skill gaps** using genuine symbolic reasoning — **zero machine learning** and **zero hardcoded questionnaire mappings**.
 
 ---
