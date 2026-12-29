@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# SQLite runtime database (auto-created & seeded on first launch)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

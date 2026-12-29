@@ -1,0 +1,1020 @@
+{
+  "facts": [
+    {"predicate": "Used_For", "subject": "Python", "object": "Artificial_Intelligence", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Python is the primary language for AI research and production systems."},
+    {"predicate": "Used_For", "subject": "Python", "object": "Machine_Learning", "category": "Programming Language", "subject_type": "Language", "object_type": "Subject", "description": "Python provides NumPy, Pandas, Scikit-Learn, PyTorch, and TensorFlow for ML."},
+    {"predicate": "Used_For", "subject": "Python", "object": "Data_Science", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Python excels at statistical analysis, wrangling, and visualization."},
+    {"predicate": "Used_For", "subject": "Python", "object": "Automation", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "Python scripts automate testing, DevOps, and security workflows."},
+    {"predicate": "Used_For", "subject": "Python", "object": "Robotics", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Python is widely used in ROS (Robot Operating System) prototyping."},
+    {"predicate": "Used_For", "subject": "Java", "object": "Object_Oriented_Programming", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "Java enforces strict object-oriented design principles."},
+    {"predicate": "Used_For", "subject": "Java", "object": "Software_Engineering", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Java powers large-scale enterprise backend and distributed systems."},
+    {"predicate": "Used_For", "subject": "Java", "object": "Mobile_Application_Development", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Java is a foundational language for Android app development."},
+    {"predicate": "Used_For", "subject": "C++", "object": "Competitive_Programming", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "C++ offers STL and fast execution ideal for competitive programming."},
+    {"predicate": "Used_For", "subject": "C++", "object": "Algorithms", "category": "Programming Language", "subject_type": "Language", "object_type": "Subject", "description": "C++ enables low-overhead implementation of complex algorithms."},
+    {"predicate": "Used_For", "subject": "C++", "object": "Game_Development", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "C++ is the industry standard for Unreal Engine and AAA game engines."},
+    {"predicate": "Used_For", "subject": "C++", "object": "Robotics", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "C++ drives real-time embedded and ROS robotic controllers."},
+    {"predicate": "Used_For", "subject": "C", "object": "Operating_Systems", "category": "Programming Language", "subject_type": "Language", "object_type": "Subject", "description": "OS kernels and system utilities are predominantly written in C."},
+    {"predicate": "Used_For", "subject": "C", "object": "Cybersecurity", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "C helps understand memory safety, exploits, and reverse engineering."},
+    {"predicate": "Used_For", "subject": "C", "object": "Embedded_Systems", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "C targets microcontrollers and low-level hardware interfacing."},
+    {"predicate": "Used_For", "subject": "JavaScript", "object": "Web_Development", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "JavaScript runs natively in browsers and powers full-stack web apps."},
+    {"predicate": "Used_For", "subject": "JavaScript", "object": "Frontend_Development", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "Frameworks like React, Vue, and Angular rely on JavaScript."},
+    {"predicate": "Used_For", "subject": "JavaScript", "object": "Backend_Development", "category": "Programming Language", "subject_type": "Language", "object_type": "Skill", "description": "Node.js brings JavaScript to scalable server-side APIs."},
+    {"predicate": "Used_For", "subject": "JavaScript", "object": "Human_Computer_Interaction", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "JavaScript brings interactive UI/UX prototypes to life."},
+    {"predicate": "Used_For", "subject": "SQL", "object": "Database_Management", "category": "Programming Language", "subject_type": "Language", "object_type": "Subject", "description": "SQL is the standard query language for relational databases."},
+    {"predicate": "Used_For", "subject": "SQL", "object": "Data_Science", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "SQL extracts, joins, and aggregates datasets for analytics."},
+    {"predicate": "Used_For", "subject": "SQL", "object": "Data_Analytics", "category": "Programming Language", "subject_type": "Language", "object_type": "Specialization", "description": "Business intelligence and reporting pipelines rely heavily on SQL."},
+
+    {"predicate": "Requires", "subject": "Artificial_Intelligence_and_ML", "object": "Python", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Python is required for implementing AI/ML pipelines."},
+    {"predicate": "Requires", "subject": "Artificial_Intelligence_and_ML", "object": "Statistics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Probability and statistical inference underpin learning algorithms."},
+    {"predicate": "Requires", "subject": "Artificial_Intelligence_and_ML", "object": "Mathematics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Linear algebra and calculus are required for optimization."},
+    {"predicate": "Requires", "subject": "Data_Science", "object": "Python", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Python is the primary analytical scripting language."},
+    {"predicate": "Requires", "subject": "Data_Science", "object": "Statistics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Hypothesis testing and regression require strong statistics."},
+    {"predicate": "Requires", "subject": "Data_Science", "object": "SQL", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Data scientists retrieve data from relational warehouses using SQL."},
+    {"predicate": "Requires", "subject": "Data_Science", "object": "Mathematics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Mathematical modeling supports predictive analytics."},
+    {"predicate": "Requires", "subject": "Software_Engineering", "object": "Object_Oriented_Programming", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Modular architecture depends on OOP principles."},
+    {"predicate": "Requires", "subject": "Software_Engineering", "object": "Data_Structures_and_Algorithms", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Efficient software relies on sound data structures."},
+    {"predicate": "Requires", "subject": "Software_Engineering", "object": "Database_Management", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Subject", "description": "Most software products persist data in databases."},
+    {"predicate": "Requires", "subject": "Web_Development", "object": "JavaScript", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Interactive web interfaces require JavaScript."},
+    {"predicate": "Requires", "subject": "Web_Development", "object": "Web_Development_Fundamentals", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "HTML, CSS, HTTP, and REST APIs form the core web stack."},
+    {"predicate": "Requires", "subject": "Cybersecurity", "object": "Computer_Networks", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Understanding protocols and packets is critical for security."},
+    {"predicate": "Requires", "subject": "Cybersecurity", "object": "Operating_Systems", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Linux/Windows internals underpin system hardening and defense."},
+    {"predicate": "Requires", "subject": "Mobile_Application_Development", "object": "Object_Oriented_Programming", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Android and iOS frameworks use object-oriented patterns."},
+    {"predicate": "Requires", "subject": "Mobile_Application_Development", "object": "Java", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Java or Kotlin powers native Android applications."},
+    {"predicate": "Requires", "subject": "Robotics", "object": "C++", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Real-time robotic control uses C++ for deterministic latency."},
+    {"predicate": "Requires", "subject": "Robotics", "object": "Mathematics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Kinematics and control theory rely on linear algebra and calculus."},
+    {"predicate": "Requires", "subject": "Algorithm_Design", "object": "C++", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Fast memory-controlled code suits algorithm analysis."},
+    {"predicate": "Requires", "subject": "Algorithm_Design", "object": "Data_Structures_and_Algorithms", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Mastery of graphs, DP, and trees is essential."},
+    {"predicate": "Requires", "subject": "Human_Computer_Interaction", "object": "Web_Development_Fundamentals", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "Interactive prototypes often use web technologies."},
+    {"predicate": "Requires", "subject": "Game_Development", "object": "C++", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Language", "description": "Game engines require high-performance C++ programming."},
+    {"predicate": "Requires", "subject": "Game_Development", "object": "Mathematics", "category": "Prerequisite", "subject_type": "Specialization", "object_type": "Skill", "description": "3D graphics and physics rely on vectors and matrices."},
+
+    {"predicate": "Belongs_To", "subject": "Machine_Learning", "object": "Artificial_Intelligence_and_ML", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Specialization", "description": "Machine Learning is a core subfield of AI."},
+    {"predicate": "Belongs_To", "subject": "Deep_Learning", "object": "Machine_Learning", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Subject", "description": "Deep Learning specializes in multi-layer neural networks."},
+    {"predicate": "Belongs_To", "subject": "Natural_Language_Processing", "object": "Artificial_Intelligence_and_ML", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Specialization", "description": "NLP enables machines to process human language."},
+    {"predicate": "Belongs_To", "subject": "Data_Analytics", "object": "Data_Science", "category": "Taxonomy", "subject_type": "Specialization", "object_type": "Specialization", "description": "Data Analytics focuses on deriving insights from data."},
+    {"predicate": "Belongs_To", "subject": "Algorithms", "object": "Data_Structures_and_Algorithms", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Skill", "description": "Algorithms operate directly on structured data."},
+    {"predicate": "Belongs_To", "subject": "Network_Security", "object": "Cybersecurity", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Specialization", "description": "Network Security protects communication channels."},
+    {"predicate": "Belongs_To", "subject": "Ethical_Hacking", "object": "Cybersecurity", "category": "Taxonomy", "subject_type": "Subject", "object_type": "Specialization", "description": "Ethical hacking assesses vulnerabilities defensively."},
+    {"predicate": "Belongs_To", "subject": "Frontend_Development", "object": "Web_Development", "category": "Taxonomy", "subject_type": "Skill", "object_type": "Specialization", "description": "Frontend crafts browser user interfaces."},
+    {"predicate": "Belongs_To", "subject": "Backend_Development", "object": "Web_Development", "category": "Taxonomy", "subject_type": "Skill", "object_type": "Specialization", "description": "Backend serves business logic and APIs."},
+
+    {"predicate": "Career_Path", "subject": "Artificial_Intelligence_and_ML", "object": "AI_Engineer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "AI Engineers design and deploy intelligent systems."},
+    {"predicate": "Career_Path", "subject": "Artificial_Intelligence_and_ML", "object": "Researcher", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "AI Researchers advance theoretical and applied models."},
+    {"predicate": "Career_Path", "subject": "Data_Science", "object": "Data_Scientist", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Data Scientists build predictive models and run experiments."},
+    {"predicate": "Career_Path", "subject": "Data_Analytics", "object": "Database_Administrator", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Analytics and SQL proficiency lead toward DBA and BI roles."},
+    {"predicate": "Career_Path", "subject": "Database_Engineering", "object": "Database_Administrator", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "DBAs manage reliability, indexing, and database security."},
+    {"predicate": "Career_Path", "subject": "Software_Engineering", "object": "Software_Developer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Software Developers design, build, test, and ship applications."},
+    {"predicate": "Career_Path", "subject": "Web_Development", "object": "Web_Developer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Web Developers build responsive web apps and REST APIs."},
+    {"predicate": "Career_Path", "subject": "Cybersecurity", "object": "Cybersecurity_Analyst", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Security Analysts monitor, detect, and respond to cyber threats."},
+    {"predicate": "Career_Path", "subject": "Mobile_Application_Development", "object": "Software_Developer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Mobile engineers ship Android and cross-platform apps."},
+    {"predicate": "Career_Path", "subject": "Human_Computer_Interaction", "object": "UI_UX_Designer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "UI/UX Designers craft intuitive, accessible user experiences."},
+    {"predicate": "Career_Path", "subject": "Algorithm_Design", "object": "Researcher", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Strong algorithmic foundations support CS research roles."},
+    {"predicate": "Career_Path", "subject": "Robotics", "object": "AI_Engineer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Robotics blends AI perception with embedded control."},
+    {"predicate": "Career_Path", "subject": "Game_Development", "object": "Software_Developer", "category": "Career", "subject_type": "Specialization", "object_type": "Career", "description": "Game Developers engineer interactive real-time simulations."},
+
+    {"predicate": "Related_To", "subject": "Statistics", "object": "Machine_Learning", "category": "Academic Subject", "subject_type": "Skill", "object_type": "Subject", "description": "Statistical learning theory explains model generalization."},
+    {"predicate": "Related_To", "subject": "Mathematics", "object": "Artificial_Intelligence_and_ML", "category": "Academic Subject", "subject_type": "Skill", "object_type": "Specialization", "description": "Linear algebra and calculus are pillars of modern AI."},
+    {"predicate": "Related_To", "subject": "Database_Management", "object": "Data_Analytics", "category": "Academic Subject", "subject_type": "Subject", "object_type": "Specialization", "description": "Relational modeling ensures reliable analytical queries."},
+    {"predicate": "Related_To", "subject": "Operating_Systems", "object": "Computer_Networks", "category": "Academic Subject", "subject_type": "Skill", "object_type": "Skill", "description": "Networking stacks execute inside operating system kernels."}
+  ],
+
+  "rules": [
+    {
+      "rule_id": "R01",
+      "name": "Quantitative Python Foundation",
+      "description": "Derives intermediate readiness when student knows Python and Statistics.",
+      "category": "Foundation",
+      "priority": 90,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "Python", "label": "Knows Python"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Statistics", "label": "Knows Statistics"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Quantitative_Python"},
+      "explanation_template": "Because the student knows Python and Statistics, they satisfy the Quantitative Python foundation required for AI and Data Science tracks."
+    },
+    {
+      "rule_id": "R02",
+      "name": "Enterprise OOP Foundation",
+      "description": "Derives readiness for object-oriented software engineering tracks.",
+      "category": "Foundation",
+      "priority": 88,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "Java", "label": "Knows Java"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Object_Oriented_Programming", "label": "Knows OOP"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Enterprise_OOP"},
+      "explanation_template": "Proficiency in Java combined with OOP principles builds the Enterprise OOP foundation."
+    },
+    {
+      "rule_id": "R03",
+      "name": "Web Stack Foundation",
+      "description": "Derives web engineering readiness from JavaScript and Web Development knowledge.",
+      "category": "Foundation",
+      "priority": 87,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "JavaScript", "label": "Knows JavaScript"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Web_Development_Fundamentals", "label": "Knows Web Development"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Web_Stack"},
+      "explanation_template": "JavaScript paired with core Web Development concepts establishes full-stack web readiness."
+    },
+    {
+      "rule_id": "R04",
+      "name": "Data Management Foundation",
+      "description": "Derives database readiness from SQL and DBMS knowledge.",
+      "category": "Foundation",
+      "priority": 86,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "SQL", "label": "Knows SQL"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Database_Management", "label": "Knows DBMS"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Data_Management"},
+      "explanation_template": "Combining SQL querying with DBMS theory establishes a strong Data Management foundation."
+    },
+    {
+      "rule_id": "R05",
+      "name": "Network & Systems Security Foundation",
+      "description": "Derives infrastructure readiness from Computer Networks and Operating Systems.",
+      "category": "Foundation",
+      "priority": 86,
+      "conditions": [
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Computer_Networks", "label": "Knows Computer Networks"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Operating_Systems", "label": "Knows Operating Systems"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Network_Systems"},
+      "explanation_template": "Understanding both Computer Networks and Operating Systems prepares the student for security and systems domains."
+    },
+    {
+      "rule_id": "R06",
+      "name": "Algorithmic Systems Foundation",
+      "description": "Derives strong algorithmic foundation from C++ and DSA.",
+      "category": "Foundation",
+      "priority": 85,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "C++", "label": "Knows C++"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Data_Structures_and_Algorithms", "label": "Knows DSA"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Algorithmic_Systems"},
+      "explanation_template": "C++ efficiency together with Data Structures & Algorithms builds the Algorithmic Systems foundation."
+    },
+    {
+      "rule_id": "R07",
+      "name": "Mathematical Modeling Foundation",
+      "description": "Derives analytical math readiness from Mathematics and Statistics.",
+      "category": "Foundation",
+      "priority": 84,
+      "conditions": [
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Mathematics", "label": "Knows Mathematics"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Statistics", "label": "Knows Statistics"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Mathematical_Modeling"},
+      "explanation_template": "Mathematics and Statistics together form the Mathematical Modeling foundation essential for ML and Research."
+    },
+    {
+      "rule_id": "R08",
+      "name": "Low-Level Systems Foundation",
+      "description": "Derives low-level computing readiness from C and Operating Systems.",
+      "category": "Foundation",
+      "priority": 83,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "C", "label": "Knows C"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Operating_Systems", "label": "Knows Operating Systems"}
+      ],
+      "conclusion": {"predicate": "Foundation_Ready", "subject": "?s", "object": "Low_Level_Systems"},
+      "explanation_template": "C programming alongside OS internals builds strong Low-Level Systems readiness."
+    },
+
+    {
+      "rule_id": "R09",
+      "name": "AI & ML Track (AI Interest + Quantitative Python)",
+      "description": "Multi-hop rule recommending AI & ML using derived Quantitative_Python foundation.",
+      "category": "Specialization",
+      "priority": 98,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Quantitative_Python", "label": "Quantitative Python Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Artificial_Intelligence", "label": "Interested in Artificial Intelligence"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML"},
+      "explanation_template": "Multi-hop inference: Student has Quantitative Python foundation (Python + Statistics) and is interested in Artificial Intelligence."
+    },
+    {
+      "rule_id": "R10",
+      "name": "AI & ML Track (ML Interest + Quantitative Python)",
+      "description": "Multi-hop rule recommending AI & ML for Machine Learning interest.",
+      "category": "Specialization",
+      "priority": 96,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Quantitative_Python", "label": "Quantitative Python Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Machine_Learning", "label": "Interested in Machine Learning"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML"},
+      "explanation_template": "Multi-hop inference: Student has Quantitative Python foundation and is interested in Machine Learning."
+    },
+    {
+      "rule_id": "R11",
+      "name": "AI & ML Track (Full Math Readiness)",
+      "description": "High-specificity rule combining Python, Math Modeling, and AI/ML interest.",
+      "category": "Specialization",
+      "priority": 99,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "Python", "label": "Knows Python"},
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Mathematical_Modeling", "label": "Mathematical Modeling Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Machine_Learning", "label": "Interested in Machine Learning"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML"},
+      "explanation_template": "High-specificity rule: Python + Mathematical Modeling (Math + Statistics) + Machine Learning interest strongly confirms AI & ML suitability."
+    },
+    {
+      "rule_id": "R12",
+      "name": "Data Science Track (Core Quantitative)",
+      "description": "Classic rule: Python + Statistics + Mathematics recommends Data Science.",
+      "category": "Specialization",
+      "priority": 95,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "Python", "label": "Knows Python"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Statistics", "label": "Knows Statistics"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Mathematics", "label": "Knows Mathematics"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Science"},
+      "explanation_template": "Python, Statistics, and Mathematics together satisfy the core analytical prerequisites for Data Science."
+    },
+    {
+      "rule_id": "R13",
+      "name": "Data Science Track (Interest + SQL/Python)",
+      "description": "Recommends Data Science when Quantitative Python meets Data Science interest.",
+      "category": "Specialization",
+      "priority": 94,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Quantitative_Python", "label": "Quantitative Python Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Data_Science", "label": "Interested in Data Science"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Science"},
+      "explanation_template": "Student combines Quantitative Python foundation with explicit interest in Data Science."
+    },
+    {
+      "rule_id": "R14",
+      "name": "Data Analytics Track",
+      "description": "SQL + DBMS foundation with Data Science interest recommends Data Analytics.",
+      "category": "Specialization",
+      "priority": 91,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Data_Management", "label": "Data Management Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Data_Science", "label": "Interested in Data Science"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Analytics"},
+      "explanation_template": "SQL and DBMS mastery paired with Data Science interest aligns directly with Data Analytics."
+    },
+    {
+      "rule_id": "R15",
+      "name": "Database Engineering Track",
+      "description": "SQL + DBMS + Database Administrator goal recommends Database Engineering.",
+      "category": "Specialization",
+      "priority": 89,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Data_Management", "label": "Data Management Foundation"},
+        {"predicate": "Student_Goal", "subject": "?s", "object": "Database_Administrator", "label": "Goal: Database Administrator"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Database_Engineering"},
+      "explanation_template": "Strong Data Management foundation coupled with DBA career preference indicates Database Engineering."
+    },
+    {
+      "rule_id": "R16",
+      "name": "Software Engineering Track (Java + OOP)",
+      "description": "Enterprise OOP foundation and Software Engineering interest.",
+      "category": "Specialization",
+      "priority": 94,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Enterprise_OOP", "label": "Enterprise OOP Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Software_Engineering", "label": "Interested in Software Engineering"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Software_Engineering"},
+      "explanation_template": "Enterprise OOP foundation (Java + OOP) combined with Software Engineering interest confirms this specialization."
+    },
+    {
+      "rule_id": "R17",
+      "name": "Software Engineering Track (DSA + OOP)",
+      "description": "DSA + OOP + Software Engineering interest.",
+      "category": "Specialization",
+      "priority": 90,
+      "conditions": [
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Data_Structures_and_Algorithms", "label": "Knows DSA"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Object_Oriented_Programming", "label": "Knows OOP"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Software_Engineering", "label": "Interested in Software Engineering"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Software_Engineering"},
+      "explanation_template": "DSA and OOP fundamentals with Software Engineering interest strongly support this specialization."
+    },
+    {
+      "rule_id": "R18",
+      "name": "Web Development Track",
+      "description": "JavaScript and Web Development interest recommends Web Development.",
+      "category": "Specialization",
+      "priority": 93,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "JavaScript", "label": "Knows JavaScript"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Web_Development", "label": "Interested in Web Development"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Web_Development"},
+      "explanation_template": "JavaScript knowledge aligned with Web Development interest directly qualifies the student for Web Development."
+    },
+    {
+      "rule_id": "R19",
+      "name": "Algorithm Design Track",
+      "description": "Algorithmic Systems foundation (C++ + DSA) and Software/AI problem solving.",
+      "category": "Specialization",
+      "priority": 88,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Algorithmic_Systems", "label": "Algorithmic Systems Foundation"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Mathematics", "label": "Knows Mathematics"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Algorithm_Design"},
+      "explanation_template": "C++, Data Structures & Algorithms, and Mathematics form the ideal foundation for Algorithm Design."
+    },
+    {
+      "rule_id": "R20",
+      "name": "Cybersecurity Track (Networks + OS)",
+      "description": "Network & Systems foundation with Cybersecurity interest.",
+      "category": "Specialization",
+      "priority": 95,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Network_Systems", "label": "Network & Systems Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Cybersecurity", "label": "Interested in Cybersecurity"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Cybersecurity"},
+      "explanation_template": "Knowledge of Computer Networks and Operating Systems paired with Cybersecurity interest establishes Cybersecurity readiness."
+    },
+    {
+      "rule_id": "R21",
+      "name": "Cybersecurity Track (Low-Level C + Interest)",
+      "description": "Low-level systems foundation with Cybersecurity interest.",
+      "category": "Specialization",
+      "priority": 92,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Low_Level_Systems", "label": "Low-Level Systems Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Cybersecurity", "label": "Interested in Cybersecurity"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Cybersecurity"},
+      "explanation_template": "C programming and OS internals combined with Cybersecurity interest prepare the student for systems security."
+    },
+    {
+      "rule_id": "R22",
+      "name": "Mobile Application Development Track",
+      "description": "Java/OOP foundation with Mobile App Development interest.",
+      "category": "Specialization",
+      "priority": 90,
+      "conditions": [
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Enterprise_OOP", "label": "Enterprise OOP Foundation"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Mobile_App_Development", "label": "Interested in Mobile App Development"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Mobile_Application_Development"},
+      "explanation_template": "Java and OOP readiness combined with interest in Mobile App Development recommends native mobile engineering."
+    },
+    {
+      "rule_id": "R23",
+      "name": "Robotics Track",
+      "description": "C++ / Math skills and Robotics interest.",
+      "category": "Specialization",
+      "priority": 90,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "C++", "label": "Knows C++"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Mathematics", "label": "Knows Mathematics"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Robotics", "label": "Interested in Robotics"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Robotics"},
+      "explanation_template": "C++ control programming, Mathematics, and Robotics interest qualify the student for the Robotics specialization."
+    },
+    {
+      "rule_id": "R24",
+      "name": "Game Development Track",
+      "description": "C++, Mathematics, and Game Development interest.",
+      "category": "Specialization",
+      "priority": 89,
+      "conditions": [
+        {"predicate": "Student_Knows", "subject": "?s", "object": "C++", "label": "Knows C++"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Mathematics", "label": "Knows Mathematics"},
+        {"predicate": "Student_Interested", "subject": "?s", "object": "Game_Development", "label": "Interested in Game Development"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Game_Development"},
+      "explanation_template": "C++ engine programming and Mathematics paired with Game Development interest recommend Game Development."
+    },
+    {
+      "rule_id": "R25",
+      "name": "Human-Computer Interaction (UI/UX) Track",
+      "description": "UI/UX interest with Web or JavaScript foundation.",
+      "category": "Specialization",
+      "priority": 88,
+      "conditions": [
+        {"predicate": "Student_Interested", "subject": "?s", "object": "UI_UX_Design", "label": "Interested in UI/UX Design"},
+        {"predicate": "Student_Tech", "subject": "?s", "object": "Web_Development_Fundamentals", "label": "Knows Web Development"}
+      ],
+      "conclusion": {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Human_Computer_Interaction"},
+      "explanation_template": "Interest in UI/UX Design backed by Web Development skills aligns with Human-Computer Interaction."
+    },
+
+    {
+      "rule_id": "R26",
+      "name": "Career: AI Engineer",
+      "description": "Recommends AI Engineer career from derived AI & ML specialization.",
+      "category": "Career",
+      "priority": 82,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML", "label": "AI & ML Recommended"},
+        {"predicate": "Student_Knows", "subject": "?s", "object": "Python", "label": "Knows Python"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "AI_Engineer"},
+      "explanation_template": "Chained from AI & ML specialization and Python proficiency to recommend the AI Engineer career path."
+    },
+    {
+      "rule_id": "R27",
+      "name": "Career: Data Scientist",
+      "description": "Recommends Data Scientist from derived Data Science specialization.",
+      "category": "Career",
+      "priority": 81,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Science", "label": "Data Science Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Data_Scientist"},
+      "explanation_template": "Students qualified for the Data Science specialization are direct candidates for Data Scientist roles."
+    },
+    {
+      "rule_id": "R28",
+      "name": "Career: Software Developer",
+      "description": "Recommends Software Developer from Software Engineering specialization.",
+      "category": "Career",
+      "priority": 80,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Software_Engineering", "label": "Software Engineering Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Software_Developer"},
+      "explanation_template": "Software Engineering track directly prepares graduates for Software Developer positions."
+    },
+    {
+      "rule_id": "R29",
+      "name": "Career: Web Developer",
+      "description": "Recommends Web Developer from Web Development specialization.",
+      "category": "Career",
+      "priority": 80,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Web_Development", "label": "Web Development Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Web_Developer"},
+      "explanation_template": "Qualifying for Web Development leads directly to the Web Developer career path."
+    },
+    {
+      "rule_id": "R30",
+      "name": "Career: Cybersecurity Analyst",
+      "description": "Recommends Cybersecurity Analyst from Cybersecurity specialization.",
+      "category": "Career",
+      "priority": 80,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Cybersecurity", "label": "Cybersecurity Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Cybersecurity_Analyst"},
+      "explanation_template": "Cybersecurity specialization prepares the student for defensive Cybersecurity Analyst careers."
+    },
+    {
+      "rule_id": "R31",
+      "name": "Career: Database Administrator",
+      "description": "Recommends DBA from Data Analytics or Database Engineering.",
+      "category": "Career",
+      "priority": 78,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Analytics", "label": "Data Analytics Recommended"},
+        {"predicate": "Student_Knows", "subject": "?s", "object": "SQL", "label": "Knows SQL"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Database_Administrator"},
+      "explanation_template": "Data Analytics readiness paired with SQL proficiency supports Database Administrator careers."
+    },
+    {
+      "rule_id": "R32",
+      "name": "Career: UI/UX Designer",
+      "description": "Recommends UI/UX Designer from HCI specialization.",
+      "category": "Career",
+      "priority": 78,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Human_Computer_Interaction", "label": "HCI Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "UI_UX_Designer"},
+      "explanation_template": "Human-Computer Interaction specialization leads directly to UI/UX Designer roles."
+    },
+    {
+      "rule_id": "R33",
+      "name": "Career: Researcher",
+      "description": "Recommends Researcher from Algorithm Design or Math Modeling + AI.",
+      "category": "Career",
+      "priority": 79,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML", "label": "AI & ML Recommended"},
+        {"predicate": "Foundation_Ready", "subject": "?s", "object": "Mathematical_Modeling", "label": "Mathematical Modeling Foundation"}
+      ],
+      "conclusion": {"predicate": "Recommend_Career", "subject": "?s", "object": "Researcher"},
+      "explanation_template": "Combining AI & ML qualification with Mathematical Modeling strongly fits an academic or industrial Researcher role."
+    },
+
+    {
+      "rule_id": "R34",
+      "name": "Language Rec: Python for AI/DS",
+      "description": "Recommends mastering Python for AI/DS students.",
+      "category": "Language",
+      "priority": 70,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML", "label": "AI & ML Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Language", "subject": "?s", "object": "Python"},
+      "explanation_template": "Python is the dominant ecosystem for AI, ML, and deep learning libraries."
+    },
+    {
+      "rule_id": "R35",
+      "name": "Language Rec: SQL for Data Science",
+      "description": "Recommends SQL for Data Science and Analytics tracks.",
+      "category": "Language",
+      "priority": 69,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Science", "label": "Data Science Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Language", "subject": "?s", "object": "SQL"},
+      "explanation_template": "SQL is essential for extracting and aggregating large structured datasets in Data Science."
+    },
+    {
+      "rule_id": "R36",
+      "name": "Language Rec: JavaScript for Web",
+      "description": "Recommends JavaScript for Web Development and HCI tracks.",
+      "category": "Language",
+      "priority": 68,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Web_Development", "label": "Web Development Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Language", "subject": "?s", "object": "JavaScript"},
+      "explanation_template": "JavaScript enables interactive frontends and full-stack Node.js services."
+    },
+    {
+      "rule_id": "R37",
+      "name": "Subject Rec: Machine Learning",
+      "description": "Recommends Machine Learning course for AI & ML students.",
+      "category": "Subject",
+      "priority": 65,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Artificial_Intelligence_and_ML", "label": "AI & ML Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Subject", "subject": "?s", "object": "Machine_Learning"},
+      "explanation_template": "Machine Learning is the foundational core course for the AI & ML specialization."
+    },
+    {
+      "rule_id": "R38",
+      "name": "Subject Rec: Algorithms",
+      "description": "Recommends Algorithms for Software Engineering and Algorithm Design.",
+      "category": "Subject",
+      "priority": 64,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Software_Engineering", "label": "Software Engineering Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Subject", "subject": "?s", "object": "Algorithms"},
+      "explanation_template": "Algorithms strengthens system design efficiency and technical interview readiness."
+    },
+    {
+      "rule_id": "R39",
+      "name": "Subject Rec: Computer Networks",
+      "description": "Recommends Computer Networks for Cybersecurity students.",
+      "category": "Subject",
+      "priority": 64,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Cybersecurity", "label": "Cybersecurity Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Subject", "subject": "?s", "object": "Computer_Networks"},
+      "explanation_template": "Mastery of TCP/IP, routing, and protocols is mandatory for Cybersecurity practice."
+    },
+    {
+      "rule_id": "R40",
+      "name": "Subject Rec: Database Management",
+      "description": "Recommends Database Management for Data Science students.",
+      "category": "Subject",
+      "priority": 63,
+      "conditions": [
+        {"predicate": "Recommend_Specialization", "subject": "?s", "object": "Data_Science", "label": "Data Science Recommended"}
+      ],
+      "conclusion": {"predicate": "Recommend_Subject", "subject": "?s", "object": "Database_Management"},
+      "explanation_template": "Database Management teaches schema normalization, indexing, and scalable storage."
+    }
+  ],
+
+  "fol_statements": [
+    {
+      "title": "Machine Learning Language Axiom",
+      "formula": "∀x (MachineLearningStudent(x) → NeedsPython(x))",
+      "english": "For every student x, if x studies Machine Learning, then x needs Python.",
+      "explanation": "Universal quantifier (∀) applies across all students. Used to derive language requirements and skill gaps.",
+      "category": "Specialization"
+    },
+    {
+      "title": "Data Science Statistics Axiom",
+      "formula": "∀x (DataScienceStudent(x) → NeedsStatistics(x))",
+      "english": "For every student x, if x specializes in Data Science, then x needs Statistics.",
+      "explanation": "Encodes the mandatory quantitative prerequisite linking Data Science to statistical reasoning.",
+      "category": "Specialization"
+    },
+    {
+      "title": "AI Engineer Qualification Rule",
+      "formula": "∀x ((Knows(x, Python) ∧ Knows(x, Statistics) ∧ Interested(x, AI)) → Suitable(x, AI_and_ML))",
+      "english": "Any student who knows Python, Statistics, and is interested in AI is suitable for the AI & ML specialization.",
+      "explanation": "Conjunction (∧) combines three ground predicates via implication (→) to match production rule R09.",
+      "category": "Inference"
+    },
+    {
+      "title": "Cybersecurity Systems Axiom",
+      "formula": "∀x ((Knows(x, Networks) ∧ Knows(x, OS) ∧ Interested(x, Cybersecurity)) → Suitable(x, Cybersecurity))",
+      "english": "Every student with Computer Networks, Operating Systems knowledge, and Cybersecurity interest qualifies for Cybersecurity.",
+      "explanation": "Represents the dual infrastructure prerequisite needed before specializing in defensive or offensive security.",
+      "category": "Inference"
+    },
+    {
+      "title": "Career Path Existential Link",
+      "formula": "∃c (CareerPath(AI_and_ML, c) ∧ HighDemand(c))",
+      "english": "There exists at least one career path c linked to AI & ML that is in high demand.",
+      "explanation": "Existential quantifier (∃) asserts the existence of valid career outcomes such as AI_Engineer or Researcher.",
+      "category": "Career"
+    },
+    {
+      "title": "Web Development Transitivity",
+      "formula": "∀x ((Knows(x, JavaScript) ∧ Interested(x, WebDev)) → (Recommend(x, WebDev) ∧ RecommendCareer(x, WebDeveloper)))",
+      "english": "Students knowing JavaScript and interested in Web Dev receive both the specialization and career recommendation.",
+      "explanation": "Demonstrates multi-hop logical consequence chaining from specialization to career.",
+      "category": "Chaining"
+    },
+    {
+      "title": "Skill Gap Negation Rule",
+      "formula": "∀x,s ((Target(x, s) ∧ Requires(s, k) ∧ ¬Knows(x, k)) → SkillGap(x, k))",
+      "english": "For any student x and specialization s, if s requires skill k and x does not know k, then k is a skill gap.",
+      "explanation": "Uses negation (¬) to formally define the Skill Gap Analysis engine.",
+      "category": "Skill Gap"
+    },
+    {
+      "title": "Software Engineering OOP Requirement",
+      "formula": "∀x (SoftwareEngineeringStudent(x) → (NeedsOOP(x) ∧ NeedsDSA(x)))",
+      "english": "Every Software Engineering student needs both Object-Oriented Programming and Data Structures & Algorithms.",
+      "explanation": "Captures the dual structural foundation of enterprise software development.",
+      "category": "Specialization"
+    }
+  ],
+
+  "catalog": [
+    {
+      "item_type": "Specialization",
+      "code": "Artificial_Intelligence_and_ML",
+      "name": "Artificial Intelligence and Machine Learning",
+      "summary": "Design intelligent systems capable of reasoning, perception, natural language processing, and statistical learning.",
+      "required_languages": ["Python", "C++"],
+      "required_skills": ["Statistics", "Mathematics", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Artificial Intelligence", "Machine Learning", "Statistics", "Algorithms"],
+      "prerequisites": ["Python", "Statistics", "Mathematics", "Data Structures and Algorithms"],
+      "relevant_interests": ["Artificial Intelligence", "Machine Learning", "Robotics"],
+      "learning_path": [
+        "Strengthen Mathematics (Linear Algebra, Calculus & Probability).",
+        "Master Python scientific stack (NumPy, Pandas, Matplotlib).",
+        "Study Machine Learning Fundamentals and supervised/unsupervised models.",
+        "Build end-to-end AI projects (NLP, Computer Vision, or Expert Systems)."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Data_Science",
+      "name": "Data Science",
+      "summary": "Extract actionable knowledge and predictive models from large structured and unstructured datasets.",
+      "required_languages": ["Python", "SQL"],
+      "required_skills": ["Statistics", "Mathematics", "Database Management Systems"],
+      "recommended_subjects": ["Statistics", "Database Management", "Machine Learning"],
+      "prerequisites": ["Python", "Statistics", "Mathematics", "SQL"],
+      "relevant_interests": ["Data Science", "Machine Learning", "Artificial Intelligence"],
+      "learning_path": [
+        "Build strong foundations in Statistics and Probability.",
+        "Practice SQL joins, window functions, and data warehousing.",
+        "Learn Python data wrangling and visualization with Pandas and Plotly.",
+        "Apply regression, classification, and storytelling in capstone datasets."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Data_Analytics",
+      "name": "Data Analytics",
+      "summary": "Transform operational databases into clear business intelligence dashboards, KPIs, and strategic insights.",
+      "required_languages": ["SQL", "Python"],
+      "required_skills": ["Database Management Systems", "Statistics"],
+      "recommended_subjects": ["Database Management", "Statistics"],
+      "prerequisites": ["SQL", "Database Management Systems", "Statistics"],
+      "relevant_interests": ["Data Science"],
+      "learning_path": [
+        "Master relational modeling and advanced SQL queries.",
+        "Learn descriptive statistics and hypothesis testing.",
+        "Build interactive dashboards with BI tools and Plotly.",
+        "Complete a real-world business analytics case study."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Software_Engineering",
+      "name": "Software Engineering",
+      "summary": "Architect, build, test, and maintain reliable, scalable software systems using engineering best practices.",
+      "required_languages": ["Java", "Python", "JavaScript"],
+      "required_skills": ["Object-Oriented Programming", "Data Structures and Algorithms", "Database Management Systems"],
+      "recommended_subjects": ["Software Engineering", "Data Structures", "Algorithms", "Database Management"],
+      "prerequisites": ["Java", "Object-Oriented Programming", "Data Structures and Algorithms"],
+      "relevant_interests": ["Software Engineering", "Web Development"],
+      "learning_path": [
+        "Solidify OOP principles and SOLID design patterns.",
+        "Practice Data Structures, Algorithms, and complexity analysis.",
+        "Learn Git workflows, automated testing, and CI/CD pipelines.",
+        "Build a modular full-stack or enterprise microservice project."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Web_Development",
+      "name": "Web Development",
+      "summary": "Build modern, responsive, accessible frontend interfaces and scalable backend APIs for the web.",
+      "required_languages": ["JavaScript", "SQL", "Python"],
+      "required_skills": ["Web Development", "Database Management Systems"],
+      "recommended_subjects": ["Database Management", "Software Engineering", "Computer Networks"],
+      "prerequisites": ["JavaScript", "Web Development"],
+      "relevant_interests": ["Web Development", "UI/UX Design", "Software Engineering"],
+      "learning_path": [
+        "Master semantic HTML5, modern CSS, and ES6+ JavaScript.",
+        "Learn a component framework (React, Vue, or Next.js).",
+        "Develop REST/GraphQL backends with authentication and SQL databases.",
+        "Deploy full-stack projects with HTTPS, caching, and monitoring."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Cybersecurity",
+      "name": "Cybersecurity",
+      "summary": "Protect networks, operating systems, applications, and data from threats, breaches, and vulnerabilities.",
+      "required_languages": ["C", "Python"],
+      "required_skills": ["Computer Networks", "Operating Systems"],
+      "recommended_subjects": ["Computer Networks", "Operating Systems"],
+      "prerequisites": ["Computer Networks", "Operating Systems", "C"],
+      "relevant_interests": ["Cybersecurity"],
+      "learning_path": [
+        "Deepen knowledge of TCP/IP, DNS, TLS, and firewall architectures.",
+        "Master Linux administration and operating system internals.",
+        "Practice ethical hacking fundamentals in legal sandbox labs.",
+        "Study incident response, cryptography, and SIEM monitoring."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Mobile_Application_Development",
+      "name": "Mobile Application Development",
+      "summary": "Design and engineer performant native and cross-platform applications for Android and iOS devices.",
+      "required_languages": ["Java", "JavaScript"],
+      "required_skills": ["Object-Oriented Programming", "Web Development"],
+      "recommended_subjects": ["Software Engineering", "Database Management"],
+      "prerequisites": ["Java", "Object-Oriented Programming"],
+      "relevant_interests": ["Mobile App Development", "UI/UX Design"],
+      "learning_path": [
+        "Strengthen OOP and event-driven architecture concepts.",
+        "Learn native Android (Java/Kotlin) or Flutter/React Native.",
+        "Integrate local storage, REST APIs, and push notifications.",
+        "Publish a polished mobile app with accessibility testing."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Robotics",
+      "name": "Robotics",
+      "summary": "Combine embedded systems, control theory, kinematics, and AI perception to build autonomous machines.",
+      "required_languages": ["C++", "Python"],
+      "required_skills": ["Mathematics", "Operating Systems", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Artificial Intelligence", "Operating Systems", "Algorithms"],
+      "prerequisites": ["C++", "Mathematics", "Python"],
+      "relevant_interests": ["Robotics", "Artificial Intelligence"],
+      "learning_path": [
+        "Strengthen linear algebra, calculus, and classical mechanics.",
+        "Master modern C++ and real-time Linux/RTOS concepts.",
+        "Learn Robot Operating System (ROS 2) and Gazebo simulation.",
+        "Integrate computer vision and path-planning algorithms."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Algorithm_Design",
+      "name": "Algorithm Design",
+      "summary": "Analyze computational complexity and craft optimal algorithms for high-performance and research problems.",
+      "required_languages": ["C++", "Python"],
+      "required_skills": ["Data Structures and Algorithms", "Mathematics"],
+      "recommended_subjects": ["Data Structures", "Algorithms"],
+      "prerequisites": ["C++", "Data Structures and Algorithms", "Mathematics"],
+      "relevant_interests": ["Software Engineering", "Artificial Intelligence"],
+      "learning_path": [
+        "Master asymptotic analysis and recurrence relations.",
+        "Practice greedy, divide-and-conquer, dynamic programming, and graph algorithms.",
+        "Solve timed algorithmic challenges in C++ STL.",
+        "Explore approximation, randomized, and parallel algorithms."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Game_Development",
+      "name": "Game Development",
+      "summary": "Engineer interactive 2D/3D worlds combining real-time rendering, physics simulation, and gameplay systems.",
+      "required_languages": ["C++", "C"],
+      "required_skills": ["Mathematics", "Object-Oriented Programming", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Algorithms", "Software Engineering"],
+      "prerequisites": ["C++", "Mathematics"],
+      "relevant_interests": ["Game Development", "UI/UX Design"],
+      "learning_path": [
+        "Master 3D linear algebra, vectors, matrices, and quaternions.",
+        "Build strong C++ memory management and OOP design habits.",
+        "Learn Unreal Engine or Godot scripting and physics pipelines.",
+        "Ship a complete playable prototype with optimized frame pacing."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Human_Computer_Interaction",
+      "name": "Human-Computer Interaction",
+      "summary": "Research, prototype, and evaluate intuitive, accessible, human-centered interactive software interfaces.",
+      "required_languages": ["JavaScript"],
+      "required_skills": ["Web Development", "Statistics"],
+      "recommended_subjects": ["Software Engineering", "Statistics"],
+      "prerequisites": ["Web Development", "JavaScript"],
+      "relevant_interests": ["UI/UX Design", "Web Development"],
+      "learning_path": [
+        "Learn cognitive psychology basics and usability heuristics.",
+        "Practice wireframing and interactive prototyping in Figma.",
+        "Implement accessible interfaces with HTML, CSS, and JavaScript.",
+        "Conduct structured usability testing and iterate on feedback."
+      ]
+    },
+    {
+      "item_type": "Specialization",
+      "code": "Database_Engineering",
+      "name": "Database Engineering",
+      "summary": "Design high-availability relational and distributed storage systems tuned for throughput and integrity.",
+      "required_languages": ["SQL", "Python"],
+      "required_skills": ["Database Management Systems", "Operating Systems"],
+      "recommended_subjects": ["Database Management", "Operating Systems", "Data Structures"],
+      "prerequisites": ["SQL", "Database Management Systems"],
+      "relevant_interests": ["Data Science", "Software Engineering"],
+      "learning_path": [
+        "Master relational algebra, normalization, and ACID transactions.",
+        "Study B-trees, query execution plans, and indexing strategies.",
+        "Practice replication, sharding, backup, and role-based security.",
+        "Benchmark SQL and NoSQL workloads under concurrency."
+      ]
+    },
+    {
+      "item_type": "Career",
+      "code": "AI_Engineer",
+      "name": "AI Engineer",
+      "summary": "Builds, evaluates, and deploys machine learning and knowledge-based intelligent applications in production.",
+      "required_languages": ["Python", "C++"],
+      "required_skills": ["Statistics", "Mathematics", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Artificial Intelligence", "Machine Learning", "Statistics"],
+      "prerequisites": ["Python", "Statistics", "Mathematics"],
+      "relevant_interests": ["Artificial Intelligence", "Machine Learning"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Data_Scientist",
+      "name": "Data Scientist",
+      "summary": "Applies statistics, machine learning, and storytelling to solve business and scientific problems with data.",
+      "required_languages": ["Python", "SQL"],
+      "required_skills": ["Statistics", "Mathematics", "Database Management Systems"],
+      "recommended_subjects": ["Statistics", "Machine Learning", "Database Management"],
+      "prerequisites": ["Python", "SQL", "Statistics"],
+      "relevant_interests": ["Data Science", "Machine Learning"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Software_Developer",
+      "name": "Software Developer",
+      "summary": "Designs, codes, tests, and maintains robust software products across desktop, cloud, and mobile.",
+      "required_languages": ["Java", "Python", "C++"],
+      "required_skills": ["Object-Oriented Programming", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Software Engineering", "Data Structures", "Algorithms"],
+      "prerequisites": ["Object-Oriented Programming", "Data Structures and Algorithms"],
+      "relevant_interests": ["Software Engineering", "Mobile App Development", "Game Development"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Web_Developer",
+      "name": "Web Developer",
+      "summary": "Engineers full-stack interactive websites, progressive web apps, and scalable API backends.",
+      "required_languages": ["JavaScript", "SQL"],
+      "required_skills": ["Web Development", "Database Management Systems"],
+      "recommended_subjects": ["Software Engineering", "Database Management", "Computer Networks"],
+      "prerequisites": ["JavaScript", "Web Development"],
+      "relevant_interests": ["Web Development", "UI/UX Design"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Cybersecurity_Analyst",
+      "name": "Cybersecurity Analyst",
+      "summary": "Monitors enterprise systems, conducts vulnerability assessments, and mitigates active cyber threats.",
+      "required_languages": ["Python", "C"],
+      "required_skills": ["Computer Networks", "Operating Systems"],
+      "recommended_subjects": ["Computer Networks", "Operating Systems"],
+      "prerequisites": ["Computer Networks", "Operating Systems"],
+      "relevant_interests": ["Cybersecurity"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Database_Administrator",
+      "name": "Database Administrator",
+      "summary": "Ensures database performance, availability, backup recovery, and secure schema governance.",
+      "required_languages": ["SQL", "Python"],
+      "required_skills": ["Database Management Systems", "Operating Systems"],
+      "recommended_subjects": ["Database Management", "Operating Systems"],
+      "prerequisites": ["SQL", "Database Management Systems"],
+      "relevant_interests": ["Data Science", "Software Engineering"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "UI_UX_Designer",
+      "name": "UI/UX Designer",
+      "summary": "Crafts clear, accessible user journeys, wireframes, and interactive design systems backed by research.",
+      "required_languages": ["JavaScript"],
+      "required_skills": ["Web Development", "Statistics"],
+      "recommended_subjects": ["Software Engineering", "Statistics"],
+      "prerequisites": ["Web Development"],
+      "relevant_interests": ["UI/UX Design", "Web Development"],
+      "learning_path": []
+    },
+    {
+      "item_type": "Career",
+      "code": "Researcher",
+      "name": "Researcher",
+      "summary": "Explores novel algorithms, AI architectures, and theoretical foundations in academia or industrial labs.",
+      "required_languages": ["Python", "C++"],
+      "required_skills": ["Mathematics", "Statistics", "Data Structures and Algorithms"],
+      "recommended_subjects": ["Artificial Intelligence", "Algorithms", "Statistics"],
+      "prerequisites": ["Mathematics", "Statistics", "Data Structures and Algorithms"],
+      "relevant_interests": ["Artificial Intelligence", "Machine Learning", "Robotics"],
+      "learning_path": []
+    }
+  ],
+
+  "sample_students": [
+    {
+      "student_code": "STU-AI-01",
+      "name": "Ayesha Rahman (AI Demo)",
+      "department": "Computer Science & Engineering",
+      "academic_year": "3rd Year",
+      "cgpa": 3.82,
+      "completed_courses": ["Introduction to Programming", "Data Structures", "Statistics", "Database Management"],
+      "skills": {
+        "C": "Beginner",
+        "C++": "Intermediate",
+        "Java": "Not Familiar",
+        "Python": "Advanced",
+        "JavaScript": "Beginner",
+        "SQL": "Intermediate"
+      },
+      "technical_knowledge": ["Data Structures and Algorithms", "Statistics", "Mathematics", "Database Management Systems"],
+      "interests": ["Artificial Intelligence", "Machine Learning", "Data Science"],
+      "career_preferences": ["AI Engineer", "Data Scientist", "Researcher"]
+    },
+    {
+      "student_code": "STU-WEB-02",
+      "name": "Rafiul Islam (Web & UX Demo)",
+      "department": "Software Engineering",
+      "academic_year": "2nd Year",
+      "cgpa": 3.55,
+      "completed_courses": ["Web Programming", "Object-Oriented Programming", "Database Management"],
+      "skills": {
+        "C": "Beginner",
+        "C++": "Not Familiar",
+        "Java": "Intermediate",
+        "Python": "Beginner",
+        "JavaScript": "Advanced",
+        "SQL": "Intermediate"
+      },
+      "technical_knowledge": ["Web Development", "Object-Oriented Programming", "Database Management Systems"],
+      "interests": ["Web Development", "UI/UX Design", "Software Engineering"],
+      "career_preferences": ["Web Developer", "UI/UX Designer", "Software Developer"]
+    },
+    {
+      "student_code": "STU-SEC-03",
+      "name": "Nadia Karim (Cybersecurity Demo)",
+      "department": "Information Technology",
+      "academic_year": "4th Year",
+      "cgpa": 3.68,
+      "completed_courses": ["Computer Networks", "Operating Systems", "C Programming"],
+      "skills": {
+        "C": "Advanced",
+        "C++": "Intermediate",
+        "Java": "Not Familiar",
+        "Python": "Intermediate",
+        "JavaScript": "Beginner",
+        "SQL": "Beginner"
+      },
+      "technical_knowledge": ["Computer Networks", "Operating Systems", "Data Structures and Algorithms"],
+      "interests": ["Cybersecurity", "Robotics"],
+      "career_preferences": ["Cybersecurity Analyst"]
+    }
+  ]
+}
